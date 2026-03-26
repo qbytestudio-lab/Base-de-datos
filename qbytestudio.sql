@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 19-03-2026 a las 14:35:31
+-- Tiempo de generación: 26-03-2026 a las 15:40:51
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -298,7 +298,9 @@ INSERT INTO `estudiante_clase` (`Copia_IDestudiante`, `Copia_IDclase`) VALUES
 (3006018, 5012931),
 (3009032, 5074930),
 (3001982, 5050193),
-(3006193, 5012931);
+(3006193, 5012931),
+(3004812, 5074930),
+(3009102, 5012931);
 
 -- --------------------------------------------------------
 
